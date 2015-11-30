@@ -1,4 +1,4 @@
-Welcome to the Arduino-Blinds wiki!
+# Welcome to the Arduino-Blinds wiki!
 
 The four students are Frank St-Amour, Jeff Alfonzo, Caleb Hacala and Micheal O-T.
 
