@@ -1,8 +1,7 @@
-# Welcome to the Arduino-Blinds wiki!
 
 The four students are Frank St-Amour, Jeff Alfonso, Caleb Hacala and Micheal O-T.
 
-The four students in this group have chosen to rebuild and improve the blind system in new wing classrooms in the new Loyola High School building in Montreal Quebec. In these new wing classrooms of the school, there are panels in each classroom that can perform a number of functions such as; turn lights on and off, turn on audio, control blinds, lower the projection screen etc. Blinds lowering at a consistent height can make the blinds move too low or too high. We plan on employing analogue control to the blinds. This analogue stick would allow the blinds to move to whatever height necessary for the classroom.
+     The four students in this group have chosen to rebuild and improve the blind system in new wing classrooms in the new Loyola High School building in Montreal Quebec. In these new wing classrooms of the school, there are panels in each classroom that can perform a number of functions such as; turn lights on and off, turn on audio, control blinds, lower the projection screen etc. Blinds lowering at a consistent height can make the blinds move too low or too high. We plan on employing analogue control to the blinds. This analogue stick would allow the blinds to move to whatever height necessary for the classroom.
 
 https://www.youtube.com/watch?v=dKUOdg9YmQc
 
