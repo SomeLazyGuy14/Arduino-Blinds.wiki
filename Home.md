@@ -11,6 +11,7 @@ It is called a 5pcs Joystick
 Code for it to make blinds go up when pressed upwards and code for it to go down when pressed downwards.
 
 
+RESOURCES:
 
 https://www.youtube.com/watch?v=dKUOdg9YmQc
 
