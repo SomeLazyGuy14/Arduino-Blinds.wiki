@@ -3,7 +3,7 @@ The four programmers for the operation are Frank St-Amour, Jeffrey Alfonso, Cale
 
 PROJECT PROPOSAL:
 
-The four students in this group have chosen to rebuild and improve the blind system in new wing classrooms in the new Loyola High School building in Montreal Quebec. In these new wing classrooms of the school, there are panels in each classroom that can perform a number of functions such as; turn lights on and off, turn on audio, control blinds, lower the projection screen etc.The current blinds system either completely lowers the blinds or brings them all the way, there is no options in between. We plan on employing analogue control to the blinds. This analogue stick would allow the blinds to move to whatever height necessary for the classroom.
+Four students at Loyola High School, Montreal, Qc, have chosen to rebuild and improve the blind system in the new wing classrooms. In these new classrooms, there are panels that perform a number of functions, such as; turning lights on and off, turning on the audio system, controlling the blinds, lowering the projection screen, etc. The current blinds system either completely lowers the blinds or brings them all the way; there is no options in between. The plan is to employ an analogue control to adjust the blinds. This analogue stick would allow the blinds to move to whatever height necessary for the classroom.
 
 UPDATES:
 
