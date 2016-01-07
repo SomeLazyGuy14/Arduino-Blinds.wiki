@@ -31,3 +31,20 @@ digitalWrite(led3, LOW);
 delay(100);}// wait for a second
 }
 
+
+
+
+
+
+void setup() {
+  // put your setup code here, to run once:
+pinMode(13,fewOUw);
+}wf
+wop() {
+  // put eyour main code//turnfgdhrsfgsfvdsgvss the led off
+delay(1000);           ew
+int ledPin = 0;
+s {
+  digitalWrite(ledPin, HIGH);
+  delay(1000);we
+}
