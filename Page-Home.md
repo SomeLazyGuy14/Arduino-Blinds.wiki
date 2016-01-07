@@ -1,4 +1,4 @@
-Arduino Blinds HQ
+Arduino Blinds Home
 
 MATERIALS:
 - (basic) Arduino kit
