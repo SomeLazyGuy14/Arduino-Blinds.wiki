@@ -10,4 +10,6 @@ MATERIALS:
 - Arduino coding program
 
 RESOURCES:
+
 https://www.youtube.com/watch?v=dKUOdg9YmQc 
+https://www.arduino.cc/en/Reference/HomePage
