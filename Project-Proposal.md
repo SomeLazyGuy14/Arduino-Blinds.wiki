@@ -6,7 +6,7 @@ We, at Loyola High School, Montreal, Qc, have chosen to rebuild and improve the 
 
 MATERIALS:
 - (basic) Arduino kit
-- (advanced) Specialized Arduino parts are available if necessary
+- (advanced) Specialized Arduino parts are to be determined
  
 RESOURCES:
 
