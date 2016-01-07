@@ -1,0 +1,1 @@
+btw jeff came up with the idea for an analogue controlled blind system. just sayin
