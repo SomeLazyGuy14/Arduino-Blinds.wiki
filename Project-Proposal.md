@@ -1,4 +1,4 @@
-The four programmers for the operation are Frank St-Amour, Jeffrey Alfonso, Caleb Hacala and Micheal O-T.
+The four programmers for the operation are Frank St-Amour, Jeffrey Alfonso, Caleb Hacala and Michael Christopher George O'Rourke Thomassin
 
 PROJECT PROPOSAL:
 
