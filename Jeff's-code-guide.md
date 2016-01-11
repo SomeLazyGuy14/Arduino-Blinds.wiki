@@ -6,19 +6,19 @@ Arduino is a coding system that incorporates hardware and software. This guide i
 
 ![](https://www.arduino.cc/en/uploads/Main/foundations.svg)
 
--all programs start with this format.
+-All programs start with this format.
 
 https://www.arduino.cc/en/Reference/MouseKeyboard
 
--this is a language reference guide for all terms within the coding sotware.
+-This is a language reference guide for all terms within the coding sotware.
 
 https://www.arduino.cc/en/Tutorial/Variables
 
--tutorial for how variables work.
+-Tutorial for how variables work.
 
 https://www.arduino.cc/en/Reference/FunctionDeclaration
 
--function reference tutorial
+-Function reference tutorial
 
 ![](https://www.arduino.cc/en/uploads/Reference/FuncAnatomy.png)
 
@@ -28,6 +28,14 @@ https://www.arduino.cc/en/Tutorial/DigitalPins
 
 -Arduino pins guide.
 
+https://www.arduino.cc/en/Tutorial/AnalogInputPins
+
+-Arduino analogue pins guide
+
+https://www.arduino.cc/en/Tutorial/Bridge
+
+-Bridge library guide
+
 ![](http://orig03.deviantart.net/1429/f/2015/277/7/1/big_boss___mgsv_by_jurikoi-d9bwn6l.jpg)
 
--and when searching for inspiration, it is here.
+-And when searching for inspiration, it is here.
