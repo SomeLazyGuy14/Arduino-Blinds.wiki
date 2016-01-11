@@ -1,12 +1,10 @@
-Welcome to the Arduino-Blinds wiki!
-
-Arduino Blinds Home
+Wikipage for Arduino Blinds
 
 MATERIALS:
 
-- (basic) Arduino kit
-- (advanced) Specialized Arduino parts are to be determined
-- 4 Microsoft computers
+- Arduino kit; 
+Arduino Uno, 1 axis joystick, breadboard, Micro servo, USB cable, Wires
+- A Microsoft computer
 - Arduino coding program
 
 RESOURCES:
