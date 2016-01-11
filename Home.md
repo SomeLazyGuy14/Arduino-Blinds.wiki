@@ -1,5 +1,12 @@
 Wikipage for Arduino Blinds
 
+CONTRIBUTORS:
+
+Michael Orourke-Thomassin
+Frank St-Amour
+Caleb Hacala
+Jeffery 
+
 MATERIALS:
 
 - Arduino kit; 
