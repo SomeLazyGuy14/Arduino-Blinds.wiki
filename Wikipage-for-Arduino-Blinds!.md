@@ -27,3 +27,4 @@ RESOURCES:
 
 https://www.arduino.cc/en/Reference/HomePage
 https://www.arduino.cc/en/Main/ArduinoBoardUno
+https://magnusglad.wordpress.com/2013/03/13/tested-my-sg90-servo-today/
