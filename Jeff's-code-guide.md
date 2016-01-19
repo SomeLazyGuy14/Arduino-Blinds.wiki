@@ -35,7 +35,3 @@ https://www.arduino.cc/en/Tutorial/AnalogInputPins
 https://www.arduino.cc/en/Tutorial/Bridge
 
 -Bridge library guide
-
-![](http://orig03.deviantart.net/1429/f/2015/277/7/1/big_boss___mgsv_by_jurikoi-d9bwn6l.jpg)
-
--And when searching for inspiration, it is here.
