@@ -1,2 +1,1 @@
-Courtesy Of LuckyCanuck15, DINOsaur1310, TarzanTheTryhard
-& CrazySnowman13, SomeLazyGuy09
+Courtesy of BAD GROUP and the AWESOME OT
