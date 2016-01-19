@@ -1,1 +1,2 @@
-Courtesy Of Michael O_T and GBBeats_stamourswag
+Courtesy Of LuckyCanuck15, DINOsaur1310, TarzanTheTryhard
+& CrazySnowman13, SomeLazyGuy09
