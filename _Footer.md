@@ -1,2 +1,1 @@
-Courtesy Of LuckyCanuck15, DINOsaur1310, TarzanTheTryhard
-& CrazySnowman13, SomeLazyGuy09 its the poor otay
+Courtesy of the bad group and the awesome OT
