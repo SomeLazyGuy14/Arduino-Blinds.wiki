@@ -1,1 +1,2 @@
-Courtesy of Github, Arduino Uno and Mr. Deg!
+Courtesy of LuckyCanuck15
+#ripCrazySnowman13
