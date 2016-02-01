@@ -34,3 +34,6 @@ https://www.arduino.cc/en/Tutorial/AnalogInputPins
 https://www.arduino.cc/en/Tutorial/Bridge
 
 -Bridge library guide
+
+
+![](http://ih0.redbubble.net/image.94777490.1109/flat,800x800,075,f.u1.jpg)
