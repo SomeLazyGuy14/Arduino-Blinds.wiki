@@ -2,4 +2,4 @@ Welcome to the Arduino-Blinds wiki!
 
 
 
-![](http://postimg.org/image/lvuejkqcn/)
+![](http://s7.postimg.org/kgstuup9n/Froggy.png)
