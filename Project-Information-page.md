@@ -13,14 +13,13 @@ Jeffrey Alfonso 4-E
 MATERIALS:
 
 - Arduino kit; 
-Arduino Uno, 1 axis joystick, breadboard, Micro servo, USB cable, Wires
+Arduino Uno, 1 axis joystick, breadboard, Micro servo, USB cable, Wires, Step motor, etc.
 - A Microsoft computer
 - Arduino coding program
 
 PLAN:
 
-Build code for the Micro Servo in order to work with the blinds as well. Use if statements & pins.
-
+Build code using the Micro Servo & the Step Motor in order for it to work with the blinds as well.
 
 PROJECT PROPOSAL:
 
