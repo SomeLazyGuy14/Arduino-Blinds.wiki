@@ -8,7 +8,7 @@ Frank St-Amour 4-A,
 
 Caleb Hacala 4-A
 
-Jeffrey Alfonso (Gagliardi) 4-E
+Jeffrey Alfonso 4-E
 
 MATERIALS:
 
