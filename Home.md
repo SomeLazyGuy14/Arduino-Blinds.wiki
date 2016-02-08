@@ -11,4 +11,4 @@ As of February 8 2016, there are 4 wiki pages. This Home page, 2 resource pages 
 
 * Jeff (me) has taken the liberty of creating resource pages of links to helpful Arduino tutorials for most basic concepts for the Arduino. 
 
-* The project page includes our contributors, and most importantly our project proposal. The project proposal was an **essential** part of the project so for Mr Deg, that is where you need to go to view our project proposal. 
+* The project page includes our contributors, and most importantly our project proposal. The project proposal was an **essential** part of the project so for Mr. Deg, that is where you need to go to view our project proposal. 
