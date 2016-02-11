@@ -6,7 +6,7 @@ Michael Orourke-Thomassin 4-A,
 
 Frank St-Amour 4-A,
 
-Caleb Hacala 4-A
+Caleb Hacala 4-A,
 
 Jeffrey Alfonso 4-E
 
