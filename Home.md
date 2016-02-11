@@ -1,3 +1,5 @@
+![](http://s8.postimg.org/e47hhngit/Froggy.png)
+
 
 Welcome to the Arduino-Blinds wiki, from here you can select a page using the index on the right of your screen.
 
