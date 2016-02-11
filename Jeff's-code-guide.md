@@ -34,3 +34,27 @@ https://www.arduino.cc/en/Tutorial/AnalogInputPins
 https://www.arduino.cc/en/Tutorial/Bridge
 
 -Bridge library guide
+
+    \
+                             \
+                               \\
+                                 \\
+                                  >\/ 7
+                             _.-(6'    \
+                           (=__._/`   \
+                                  )   \    |
+                                 /    /    |
+                               /     >   /
+                              j     <   _\
+                         _.-'  :          ``.
+                         \  r=._\             `.
+                       <`\ \_   \               .`-.
+                        \   r-7    `-.  ._   ' .   ` \
+                          \ `,          `-.`7  7)    )
+                            \/               \|  \'    /  `-._
+                                              ||     .'
+                                              \\   (
+                                         >\  >
+                                            ,.-'  >.'
+                                        <.' _ .''
+                                          <'
